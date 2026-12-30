@@ -397,13 +397,6 @@ Generated output files may be present in the repository after a run; they are re
 
 The PS-067 specification describes a sample evaluation scale of 120 courses, 2,500 students, 18 halls, 90 invigilators, a 12-day examination window, two holidays and eight change commands. The included `data/README.txt` documents the supplied local dataset, its dates, conventions and fixture files. The runtime counts printed by `main.py` are the authoritative counts for the particular dataset being executed.
 
----
-
-## Project summary
-
-PS-067 brings together constraint-based timetable generation, hall packing, student seating, invigilator workload allocation, command-driven schedule changes and report generation in a modular Python application. Its purpose is to provide a reproducible backend workflow for university examination planning and to make scheduling decisions and detected violations inspectable through structured output files.
-
-
 ## 18. Automated tests
 
 A standard-library `unittest` test suite is included in `tests/`. It covers deterministic course ordering, validation of duplicate identifiers and invalid course duration, student session-clash prevention, and basic hall allocation behavior.
@@ -415,3 +408,13 @@ python -m unittest discover -s tests -v
 ```
 
 No third-party test framework is required.
+
+
+---
+
+## Project summary
+
+PS-067 brings together constraint-based timetable generation, hall packing, student seating, invigilator workload allocation, command-driven schedule changes and report generation in a modular Python application. Its purpose is to provide a reproducible backend workflow for university examination planning and to make scheduling decisions and detected violations inspectable through structured output files.
+DEMO VIDEO: https://drive.google.com/file/d/1QAN5Ltid7LVGGWUyfkNepVoOmL4cLouJ/view?usp=drive_link
+
+
