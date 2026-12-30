@@ -266,7 +266,7 @@ Replace the placeholder with the HTTPS clone address of your GitHub repository:
 
 ```bash
 git clone <YOUR-GITHUB-REPOSITORY-URL>
-cd T038-PS067
+cd T038-PS-067
 ```
 
 ### Run with default folders
@@ -332,7 +332,7 @@ Always inspect both `command_results.csv` and `violations.csv` after a run. A su
 ## 15. Project directory structure
 
 ```text
-T038-PS067/
+T038-PS-067/
 │
 ├── commands/
 │   ├── __init__.py
@@ -403,4 +403,15 @@ The PS-067 specification describes a sample evaluation scale of 120 courses, 2,5
 
 PS-067 brings together constraint-based timetable generation, hall packing, student seating, invigilator workload allocation, command-driven schedule changes and report generation in a modular Python application. Its purpose is to provide a reproducible backend workflow for university examination planning and to make scheduling decisions and detected violations inspectable through structured output files.
 
-Project Demo Video: https://drive.google.com/file/d/1QAN5Ltid7LVGGWUyfkNepVoOmL4cLouJ/view?usp=sharing
+
+## 18. Automated tests
+
+A standard-library `unittest` test suite is included in `tests/`. It covers deterministic course ordering, validation of duplicate identifiers and invalid course duration, student session-clash prevention, and basic hall allocation behavior.
+
+Run all tests from the repository root:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+No third-party test framework is required.
